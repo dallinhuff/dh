@@ -1,17 +1,16 @@
 - id: fidelity-associate-swe
   organization: Fidelity Investments
-  role: Associate Software Engineer
+  role: Software Engineer
   start: "2025-06"
   image: ./img/fidelity.jpg
   description: >
-    I currently work as a software engineer for Fidelity Brokerage's Digital
-    Security cohort, which is primarily responsible for the many
-    authentication flows Fidelity supports for retail, workplace, and
-    institutional customers.
+    I currently work as a software engineer for Fidelity Digital Security,
+    which is primarily responsible for the many authentication flows
+    Fidelity supports for retail, workplace, and institutional investors.
 
     The apps and services I work most closely with are responsible for
-    managing signing and encryption keys used throughout much of our
-    enterprise infrastructure. That's about all I can say on the matter.
+    managing the signing and encryption keys used to secure millions of
+    daily customer logins.
 
 - id: opiniion-integrations-eng
   organization: Opiniion, Inc.
